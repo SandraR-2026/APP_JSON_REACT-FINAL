@@ -1,0 +1,120 @@
+.post-form {
+  margin: 0 0 1.75rem;
+  padding: 1.5rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.post-form__title {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.post-form__field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.post-form__label {
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.post-form__input,
+.post-form__textarea {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--color-text);
+  transition: border-color var(--transition-fast);
+}
+
+.post-form__textarea {
+  resize: vertical;
+}
+
+.post-form__input:focus,
+.post-form__textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.post-form__input--error {
+  border-color: var(--color-error-text);
+}
+
+.post-form__error {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--color-error-text);
+}
+
+.post-form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.post-form__submit,
+.post-form__cancel {
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.post-form__submit {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  border: 1px solid var(--color-primary);
+}
+
+.post-form__submit:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+.post-form__cancel {
+  background-color: var(--color-surface-muted);
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border-strong);
+}
+
+.post-form__cancel:hover:not(:disabled) {
+  background-color: var(--color-surface-hover);
+}
+
+.post-form__submit:disabled,
+.post-form__cancel:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .post-form {
+    padding: 1.25rem 1rem;
+  }
+
+  .post-form__actions {
+    flex-direction: column;
+  }
+
+  .post-form__submit,
+  .post-form__cancel {
+    width: 100%;
+  }
+}
